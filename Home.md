@@ -1,6 +1,8 @@
 ## Running locally
 * Build the application
   * `npm run build`
+* Change the directory to `dist`
+  * `cd dist`
 * Run using http-server
   * `http-server`
 
